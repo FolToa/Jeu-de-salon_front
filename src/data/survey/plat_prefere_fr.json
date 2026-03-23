@@ -1,0 +1,11 @@
+{
+    "name": "plat_prefere_fr",
+    "title": "Quel est le plat préféré des français ?",
+    "answers": [
+        "Pizza",
+        "Couscous",
+        "Steak-frites",
+        "Poulet roti",
+        "Gratin dauphinois"
+    ]
+}
